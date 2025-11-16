@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">AzaamarVolleyApp</string>
+    <string name="nombre">Nombre</string>
+    <string name="edad">Edad</string>
+    <string name="agregar_usuario">Agregar Usuario</string>
+    <string name="listar_usuarios">Listar Usuarios</string>
+    <string name="resultados_aparecer_n_aqu">Resultados aparecerán aquí...</string>
+    <string name="enviar_usuario">Enviar Usuario</string>
+    <string name="registro_de_usuario">Registro de Usuario</string>
+    <string name="enviar">Enviar</string>
+</resources>
